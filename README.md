@@ -52,7 +52,7 @@ You can read more about the technology behind this blog in my dedicated post:
 </br>
 
 <div align="center">
-<p> Videos, links and code blocks </p>
+<p> Videos, links and code blocks. </p>
 </div>
 
 <img src="Images/ScreenSSiteTwo.png">
